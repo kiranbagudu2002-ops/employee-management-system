@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Employee Management Dashboard</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f6fb;
+        }
+
+        .sidebar {
+            width: 240px;
+            height: 100vh;
+            background: #243b55;
+            color: white;
+            position: fixed;
+            padding: 30px 20px;
+        }
+
+        .sidebar h2 {
+            margin-bottom: 40px;
+        }
+
+        .sidebar a {
+            display: block;
+            color: white;
+            text-decoration: none;
+            padding: 15px;
+            margin-bottom: 10px;
+            border-radius: 6px;
+        }
+
+        .sidebar a:hover {
+            background: #3d5875;
+        }
+
+        .main {
+            margin-left: 240px;
+            padding: 35px;
+        }
+
+        .header {
+            margin-bottom: 30px;
+        }
+
+        .header h1 {
+            color: #243b55;
+        }
+
+        .cards {
+            display: flex;
+            gap: 20px;
+            margin-top: 30px;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            background: white;
+            padding: 30px;
+            width: 250px;
+            border-radius: 12px;
+            box-shadow: 0 3px 12px #ddd;
+        }
+
+        .card h3 {
+            color: #777;
+            margin-bottom: 15px;
+        }
+
+        .card h1 {
+            color: #243b55;
+        }
+
+        .welcome {
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            margin-top: 30px;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #243b55;
+            color: white;
+            padding: 12px 20px;
+            text-decoration: none;
+            border-radius: 6px;
+            margin-top: 20px;
+            margin-right: 10px;
+        }
+
+        .btn:hover {
+            background: #3d5875;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="sidebar">
+
+    <h2>EMS Portal</h2>
+
+    <a href="/">Dashboard</a>
+    <a href="/add-employee/">Add Employee</a>
+    <a href="/view-employees/">View Employees</a>
+    <a href="/admin/">Admin Panel</a>
+
+</div>
+
+<div class="main">
+
+    <div class="header">
+        <h1>Dashboard</h1>
+        <p>Welcome to Employee Management System</p>
+    </div>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>Total Employees</h3>
+            <h1>{{ total_employees }}</h1>
+        </div>
+
+        <div class="card">
+            <h3>System Status</h3>
+            <h1>Active</h1>
+        </div>
+
+    </div>
+
+    <div class="welcome">
+
+        <h2>Employee Management</h2>
+
+        <p>
+            Manage employee information, update records
+            and maintain employee details easily.
+        </p>
+
+        <a href="/add-employee/" class="btn">
+            + Add Employee
+        </a>
+
+        <a href="/view-employees/" class="btn">
+            View Employees
+        </a>
+
+    </div>
+
+</div>
+
+</body>
+</html>
