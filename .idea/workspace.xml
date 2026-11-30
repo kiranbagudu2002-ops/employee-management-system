@@ -5,8 +5,8 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="e213b2a8-5fed-4d61-b0fa-dba6942a6093" name="Changes" comment="initial commit - employee management system">
+      <change afterPath="$PROJECT_DIR$/employee_management_system/employee_management_system/ requirements.txt" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/employee_management_system/employee_management_system/settings.py" beforeDir="false" afterPath="$PROJECT_DIR$/employee_management_system/employee_management_system/settings.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
